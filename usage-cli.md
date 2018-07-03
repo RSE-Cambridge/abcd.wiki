@@ -34,8 +34,8 @@ connected to $DB
 ## Commands
 
 To import and export data from `.xyx` files into the data base.
-- `import`
-- `export`
+- [`import`](#importing-data)
+- [`export`](#exporting-data)
 
 To explore the frames stored in the database.
 - `select`
