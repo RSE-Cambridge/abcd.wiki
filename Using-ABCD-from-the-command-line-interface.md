@@ -1,5 +1,3 @@
-# Using ABCD from the command line interface
-
 ABCD can be used both for one-off commands
 ```
 $ abcd select [query]
@@ -31,7 +29,7 @@ connected to $DB
 [output]
 ```
 
-## Commands
+# Commands
 
 To import and export data from `.xyx` files into the data base.
 - [`import`](#importing-data)
@@ -43,32 +41,32 @@ To explore the frames stored in the database.
 - `keys`
 - `hist`
 
-### Importing Data
+## Importing Data
 
 ```
 $ abcd import data1.xyz data2.xyz
 
 ```
 
-### Exporting data
+## Exporting data
 
 ```
 $ abcd export <query>
 ```
 
-### Counting matching frames
+## Counting matching frames
 
 ```
 $ abcd count <query>
 ```
 
-### Exploring properties of frames
+## Exploring properties of frames
 
 ```
 $ abcd keys
 ```
 
-## Queries
+# Queries
 
 ```
 command := (select <columns> | count | hist <column> | <keys>) [where <query>]
