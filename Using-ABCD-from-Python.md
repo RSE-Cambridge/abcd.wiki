@@ -1,5 +1,3 @@
-# Using ABCD from Python
-
 ```
 import abcd
 abcd.select('total_energy')
