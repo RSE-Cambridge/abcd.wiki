@@ -28,7 +28,7 @@ By default this will not expose the service to the outside world - which is a se
 
 ## Installing the frontend
 
-The frontend code a python pacakge. It can setup directly in the local environment (i.e. installed to a system directory or into a virtual environment):
+The frontend code a python pacakge (requiring python version 3.6). It can setup directly in the local environment (i.e. installed to a system directory or into a virtual environment):
 ```
 pip install ~/abcd
 ```
